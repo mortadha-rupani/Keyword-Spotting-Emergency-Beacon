@@ -108,12 +108,6 @@ An alert fires after **2 consecutive valid windows**, followed by a **3 s cooldo
 5. Press the **green button** to arm, then say **"help"**.
 6. In nRF Connect, connect to **`HELP_BEACON`** and enable notifications on the two characteristics:
 
-| Characteristic | UUID | Value |
-|---|---|---|
-| Service | `12345678-1234-1234-1234-1234567890ab` | — |
-| Status | `...90ac` | `0` idle / `1` alert |
-| Message | `...90ad` | `HELP DETECTED \| help=0.912 unknown=0.051 noise=0.037` |
-
 ## Repository structure
 
 ```
@@ -150,4 +144,4 @@ All inference runs **on the device**. The only data that leaves the board is the
 ---
 
 **Mortadha Rupani** · BEng Electronics and Computer Engineering, University of Leeds
-Built for an IoT and Edge Computing module project. See [`docs/report.pdf`](docs/report.pdf) for the full write-up.
+Built for an IoT and Edge Computing module project.
